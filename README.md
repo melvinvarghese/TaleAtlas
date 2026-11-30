@@ -16,14 +16,15 @@
 
 TaleAtlas is a free, browser-based collection of folktales and traditional stories. It presents fresh, child-friendly retellings in a digital book format, designed for curious readers on phones and computers.
 
-The collection currently contains **112 stories across five broad regions**.
+The collection currently contains **301 stories across five regions**: Africa, South Asia, East Asia, Europe and Ancient Greece. Most stories come with their own illustration.
 
 ## Explore
 
-- **Read like a book** — browse a contents page and turn through two-page story spreads.
+- **Read like a book** — browse a paginated contents page and turn through two-page story spreads.
+- **Story of the Day** — a featured illustrated tale on the home page.
 - **Discover stories** — explore story cards and browse by region.
-- **Find a tale** — search by title, place, or theme.
-- **Read anywhere** — responsive layout for desktop and mobile.
+- **Find a tale** — search by title, place, character or theme.
+- **Read anywhere** — responsive layout for desktop and mobile, with keyboard navigation and reduced-motion support.
 - **No account required** — the collection runs directly in your browser.
 
 ## Open the library
@@ -46,14 +47,19 @@ There is no application server or database. The story collection is included in 
 | --- | --- |
 | `index.html` | Main page and reader interface |
 | `styles.css` | Layout, typography, and visual design |
-| `script.js` | Search, filters, story cards, and page navigation |
+| `script.js` | Search, filters, story cards, illustration alt text, and page navigation |
 | `stories.js` | Folktale content and story details |
-| `cover.svg` | Illustrated book cover |
-| `assets/` | Supporting visual assets |
+| `reading-time.js` | Computes reading times for stories without a hand-set time |
+| `source-notes.js` | Tidies the source line shown for each story |
+| `cover.svg`, `hero-illustration.svg`, `favicon.svg` | Cover, hero and icon artwork |
+| `assets/` | Story illustrations (WebP), named after each story `id` |
+| `tests/` | Automated checks for story content, markup, reading times, source notes, illustrations and browser behaviour |
 
 ## Contributing stories
 
-To add or revise a story, edit the `window.TALEATLAS_STORIES` array in `stories.js`. Follow the structure of an existing entry and give each story a unique `id`.
+To add or revise a story, edit the `window.TALEATLAS_STORIES` array in `stories.js`. Follow the structure of an existing entry (`id`, `title`, `region`, `country`, `theme`, `readingTime`, `summary`, `moral`, `leftPage`, `rightPage`) and give each story a unique `id`.
+
+To add an illustration, save it as `assets/<story id>.webp` and add a matching entry with alt text to the `artwork` list in `script.js`.
 
 Please take care when working with traditional stories:
 
