@@ -56,6 +56,7 @@ const approvedAdditionalIllustrations = [
   'the-waterfall-of-yoro-or-the-fountain-of-youth', 'a-wonderful-medicine',
   'little-silvers-dream-of-the-shoji', 'the-good-thunder',
   'the-lemon-tree-and-the-pumelo', 'the-melon-and-the-professor',
+  'why-the-sea-is-salt', 'the-fox-as-herdsman', 'the-cat-on-the-dovrefell',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);

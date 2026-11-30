@@ -793,6 +793,15 @@
     },
     'the-melon-and-the-professor': {
       alt: 'A Chinese scholar sits on a stone bench beneath a fig tree rubbing his nose as a ripe fig bounces off it beside striped watermelons on ground vines.'
+    },
+    'why-the-sea-is-salt': {
+      alt: 'Aboard a Norse sailing ship on rolling waves, a startled merchant watches a magical hand-quern pour overflowing mounds of white salt into the sea.'
+    },
+    'the-fox-as-herdsman': {
+      alt: 'A red fox dashes past a Norwegian timber farmhouse with white cream on the tip of its tail while a surprised farmwoman holds a cream bowl.'
+    },
+    'the-cat-on-the-dovrefell': {
+      alt: 'Inside a snowy Norwegian cottage on Christmas Eve, a white polar bear peeks from behind the stove as startled trolls scramble out the door.'
     }
   };
 
