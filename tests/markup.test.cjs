@@ -13,7 +13,7 @@ test('the current SEO title and description retain the canonical and Open Graph 
   assert.match(html, /<link rel="canonical" href="https:\/\/melvinvarghese\.github\.io\/TaleAtlas\/">/);
   assert.match(html, /property="og:title" content="TaleAtlas — The World Folktale Collection"/);
   assert.match(html, /property="og:description" content="A growing illustrated library of child-friendly folktales from around the world\."/);
-  assert.match(html, /property="og:image" content="https:\/\/melvinvarghese\.github\.io\/TaleAtlas\/cover\.svg"/);
+  assert.match(html, /property="og:image" content="https:\/\/melvinvarghese\.github\.io\/TaleAtlas\/cover-social\.png"/);
 });
 
 test('the page has a focusable skip target, named navigation, and live result status', () => {

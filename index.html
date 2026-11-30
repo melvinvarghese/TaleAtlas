@@ -12,13 +12,15 @@
   <meta property="og:title" content="TaleAtlas — The World Folktale Collection">
   <meta property="og:description" content="A growing illustrated library of child-friendly folktales from around the world.">
   <meta property="og:url" content="https://melvinvarghese.github.io/TaleAtlas/">
-  <meta property="og:image" content="https://melvinvarghese.github.io/TaleAtlas/cover.svg">
+  <meta property="og:image" content="https://melvinvarghese.github.io/TaleAtlas/cover-social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:image:alt" content="The illustrated TaleAtlas book cover, featuring a globe and the title TaleAtlas.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="fonts.css">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"TaleAtlas","url":"https://melvinvarghese.github.io/TaleAtlas/","description":"A growing illustrated library of child-friendly folktales from around the world.","inLanguage":"en","publisher":{"@type":"Person","name":"Melvin Varghese","url":"https://melvinvarghese.in/"}}</script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to stories</a>
@@ -45,8 +47,11 @@
         <p class="hero-label"><span class="ornament" aria-hidden="true">✳</span> THE WORLD FOLKTALE COLLECTION</p>
         <h1 id="hero-title"><span>Every culture leaves</span><em>behind a story.</em></h1>
         <p class="intro">A global collection of folktales, fables and traditional stories, illustrated and retold for today's readers.</p>
-        <button id="open-book" class="primary" type="button" aria-controls="reader">Explore the Collection</button>
-        <p class="note"><span id="hero-story-count">112 stories</span> · Traditional tales, thoughtfully retold.</p>
+        <div class="hero-actions">
+          <button id="open-book" class="primary" type="button" aria-controls="reader">Explore the Collection</button>
+          <button id="surprise-me" class="ghost-button" type="button">Surprise me</button>
+        </div>
+        <p class="note"><span id="hero-story-count">301 stories</span> · Traditional tales, thoughtfully retold.</p>
       </div>
       <div class="hero-art" aria-label="An illustration from the world of folktales">
         <img class="hero-main-art" src="assets/clever-rabbit.webp" width="760" height="700" alt="A clever rabbit leads a lion toward a stone well in a forest." fetchpriority="high">
@@ -115,9 +120,9 @@
           <p class="section-label">THE STORY LIBRARY</p>
           <h2 id="collection-title" tabindex="-1">Find a story to wander into.</h2>
         </div>
-        <span id="story-count" class="story-count" role="status" aria-live="polite" aria-atomic="true">12 stories</span>
+        <span id="story-count" class="story-count" role="status" aria-live="polite" aria-atomic="true">301 stories</span>
       </div>
-      <p class="section-intro">Discover stories from different cultures and traditions. Search by title, place, character or theme.</p>
+      <p class="section-intro">Discover stories from different cultures and traditions. Search by title, place, character or theme, or <a href="stories/">browse the full list</a>.</p>
 
       <div class="filters" role="search">
         <div class="filter-field search-field">
@@ -143,12 +148,15 @@
         </div>
       </div>
 
+      <div id="theme-chips" class="theme-chips" role="group" aria-label="Browse by theme"></div>
+
       <div id="active-filters" class="active-filters" hidden>
         <p id="active-filter-text"></p>
         <button id="clear-filters" type="button">Clear filters</button>
       </div>
 
       <div id="story-grid" class="story-grid"></div>
+      <noscript><p class="section-intro">The story library needs JavaScript for search and the book reader. You can still <a href="stories/">browse every story</a>.</p></noscript>
       <nav class="collection-pagination" id="collection-pagination" aria-label="Story collection pages" hidden>
         <button id="collection-prev" type="button" disabled>Previous</button>
         <span id="collection-page-status" aria-live="polite">Page 1 of 1</span>
@@ -167,6 +175,16 @@
 
   <footer class="site-footer">
     <a class="footer-brand" href="#top">TaleAtlas</a>
+    <nav aria-label="Footer navigation">
+      <a href="stories/">All stories</a>
+      <a href="regions/africa/">Africa</a>
+      <a href="regions/south-asia/">South Asia</a>
+      <a href="regions/east-asia/">East Asia</a>
+      <a href="regions/europe/">Europe</a>
+      <a href="regions/ancient-greece/">Ancient Greece</a>
+      <a href="themes/">Themes</a>
+      <a href="saved/">Saved</a>
+    </nav>
     <p>Made for curious minds and kind hearts.</p>
   </footer>
 
@@ -182,6 +200,7 @@
   <script src="stories.js"></script>
   <script src="reading-time.js"></script>
   <script src="source-notes.js"></script>
+  <script src="themes.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
