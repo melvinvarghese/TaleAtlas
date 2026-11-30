@@ -47,6 +47,15 @@ const approvedAdditionalIllustrations = [
   'the-laughing-dumpling', 'how-it-was-settled-who-should-rule-the-world',
   'the-two-foxes-the-mole-and-the-crows', 'the-kind-giver-and-the-grudging-giver',
   'the-man-who-was-changed-into-a-fox', 'the-old-man-of-the-sea',
+  'the-horned-owl', 'the-peacock-in-the-sky', 'the-ancient-man', 'the-flower-elves',
+  'the-dragon-after-his-winter-sleep', 'the-eagle-and-the-rice-birds',
+  'the-rattan-vine-and-the-rose-tree', 'how-an-old-man-lost-his-wen',
+  'east-light-and-the-bridge-of-fishes', 'the-sneezing-colossus',
+  'the-single-lantern-of-yamato', 'the-travels-of-two-frogs',
+  'benkei-and-the-bell', 'smells-and-jingles',
+  'the-waterfall-of-yoro-or-the-fountain-of-youth', 'a-wonderful-medicine',
+  'little-silvers-dream-of-the-shoji', 'the-good-thunder',
+  'the-lemon-tree-and-the-pumelo', 'the-melon-and-the-professor',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);

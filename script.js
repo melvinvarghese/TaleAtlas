@@ -733,6 +733,66 @@
     },
     'the-old-man-of-the-sea': {
       alt: 'Two sailors in a small boat offer a blue garment to a curious sea creature as the swirling current subsides.'
+    },
+    'the-horned-owl': {
+      alt: 'Six horned owls perch on a mossy birch branch as tiny golden sparkles drift down toward a traveler on the forest path below.'
+    },
+    'the-peacock-in-the-sky': {
+      alt: 'A graceful peacock and its fluffy peachick glide upward through a sunlit sky flanked by two attendant eagles above misty mountains.'
+    },
+    'the-ancient-man': {
+      alt: 'The ageless sage Huang An sits calmly atop a giant mossy tortoise beside a Chinese mountain path while two villagers watch.'
+    },
+    'the-flower-elves': {
+      alt: 'A Chinese scholar raises a protective banner in a blooming courtyard garden while tiny flower spirits offer him luminous blossoms.'
+    },
+    'the-dragon-after-his-winter-sleep': {
+      alt: 'A scholar bows respectfully outdoors holding an open book as a tiny glowing dragon rises into the sky and grows among the clouds.'
+    },
+    'the-eagle-and-the-rice-birds': {
+      alt: 'A mother eagle spreads her wings at her cliffside nest to welcome two returning eaglets while rice birds flutter toward golden fields below.'
+    },
+    'the-rattan-vine-and-the-rose-tree': {
+      alt: 'A blooming pink rose tree stands upright in a sunlit Chinese garden after a storm while a tangled rattan vine lies broken beside a fence.'
+    },
+    'how-an-old-man-lost-his-wen': {
+      alt: 'An elderly woodcutter dances joyfully in a lantern-lit forest clearing beside a hollow tree while cheerful horned oni clap and play drums.'
+    },
+    'east-light-and-the-bridge-of-fishes': {
+      alt: 'East Light and his three companions cross a wide dawn river over a living bridge of silver-blue fishes toward misty mountains.'
+    },
+    'the-sneezing-colossus': {
+      alt: 'A towering mossy stone Buddha puffs a gust of wind as a surprised woodcutter tumbles into bushes beside a giant fallen golden pear.'
+    },
+    'the-single-lantern-of-yamato': {
+      alt: 'An elderly woman and a temple priest look at one small paper lantern glowing warmly on the temple steps while grand lanterns stand unlit in the breeze.'
+    },
+    'the-travels-of-two-frogs': {
+      alt: 'Two frogs stand upright on a grassy mountain pass between two distant valleys, each unknowingly looking back toward the city they left.'
+    },
+    'benkei-and-the-bell': {
+      alt: 'The warrior-monk Benkei leans forward on a misty pine-lined mountain path carrying a huge bronze temple bell slung from a pole across his shoulders.'
+    },
+    'smells-and-jingles': {
+      alt: 'Outside an Edo-period street shop where a cook grills skewers over charcoal, a smiling neighbor jingles coins from a small pouch.'
+    },
+    'the-waterfall-of-yoro-or-the-fountain-of-youth': {
+      alt: 'A young Japanese woodcutter kneels on a mossy boulder beside a mountain waterfall to fill a gourd flask from the clear pool.'
+    },
+    'a-wonderful-medicine': {
+      alt: 'An elderly Korean scholar prays calmly beside a ceramic mortar and herbs on a veranda at dawn as faint goblin shadows drift away over the garden wall.'
+    },
+    'little-silvers-dream-of-the-shoji': {
+      alt: 'A young Japanese girl sits up on her futon laughing in the morning sun, holding a tapir-painted pillow as dream-clouds of a sailing ship fade.'
+    },
+    'the-good-thunder': {
+      alt: 'An elderly farming couple stands beside their thatched cottage looking upward as Rai-Taro waves from a golden cloud rising toward a sky castle.'
+    },
+    'the-lemon-tree-and-the-pumelo': {
+      alt: 'In a sunlit Chinese orchard, a gardener and his son tend a sturdy pumelo tree and a lemon tree whose branches are gently grafted together.'
+    },
+    'the-melon-and-the-professor': {
+      alt: 'A Chinese scholar sits on a stone bench beneath a fig tree rubbing his nose as a ripe fig bounces off it beside striped watermelons on ground vines.'
     }
   };
 
