@@ -926,6 +926,24 @@
     renderCards();
   }
 
+  const themeNames = [...new Set(stories.map((story) => story.theme))].sort((a, b) => a.localeCompare(b));
+  function buildThemeChips() {
+    const holder = $('theme-chips');
+    if (!holder) return;
+    holder.innerHTML = themeNames.map((theme) => `<button type="button" class="theme-chip" data-theme-chip="${esc(theme)}" aria-pressed="false">${esc(theme)}</button>`).join('');
+    holder.addEventListener('click', (event) => {
+      const chip = event.target.closest('[data-theme-chip]');
+      if (!chip) return;
+      const value = chip.dataset.themeChip;
+      updateMetadataFilter('theme', metadataFilters.theme === value ? '' : value);
+    });
+  }
+  function syncThemeChips() {
+    document.querySelectorAll('[data-theme-chip]').forEach((chip) => {
+      chip.setAttribute('aria-pressed', String(metadataFilters.theme === chip.dataset.themeChip));
+    });
+  }
+
   function renderCards() {
     const total = stories.length;
     const heroCount = $('hero-story-count');
@@ -976,7 +994,7 @@
               <button class="story-region metadata-filter" type="button" data-filter="region" data-value="${esc(story.region)}" aria-label="Filter by region: ${esc(story.region)}" aria-pressed="${metadataFilters.region === story.region}">${esc(story.region)}</button>
               <button class="story-country metadata-filter" type="button" data-filter="country" data-value="${esc(country)}" aria-label="Filter by country: ${esc(country)}" aria-pressed="${metadataFilters.country === country}">${esc(country)}</button>
             </div>
-            <h3 id="story-title-${story.index}">${esc(story.title)}</h3>
+            <h3 id="story-title-${story.index}"><a class="story-link" href="stories/${esc(story.id)}/">${esc(story.title)}</a></h3>
             <p class="story-summary">${esc(story.summary)}</p>
             <div class="card-bottom">
               <button class="metadata-filter metadata-filter--theme" type="button" data-filter="theme" data-value="${esc(story.theme)}" aria-label="Filter by theme: ${esc(story.theme)}" aria-pressed="${metadataFilters.theme === story.theme}">${esc(story.theme)}</button>
@@ -993,6 +1011,7 @@
     $('collection-prev').disabled = collectionPage === 1;
     $('collection-next').disabled = collectionPage === pageCount;
 
+    syncThemeChips();
     $('story-grid').querySelectorAll('[data-read]').forEach((button) => {
       button.addEventListener('click', () => openReader(Number(button.dataset.read)));
     });
@@ -1083,6 +1102,13 @@
     }
   });
 
+  $('surprise-me')?.addEventListener('click', () => {
+    if (!stories.length) return;
+    const pick = stories[Math.floor(Math.random() * stories.length)];
+    window.location.href = `stories/${pick.id}/`;
+  });
+
+  buildThemeChips();
   rotateHeroArtwork();
   setStoryOfTheDay();
   renderCards();
