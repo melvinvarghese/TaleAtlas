@@ -216,6 +216,10 @@ test('189 new stories retain their approved content and only approved illustrati
     'little-silvers-dream-of-the-shoji', 'the-good-thunder',
     'the-lemon-tree-and-the-pumelo', 'the-melon-and-the-professor',
     'why-the-sea-is-salt', 'the-fox-as-herdsman', 'the-cat-on-the-dovrefell',
+    'princess-on-the-glass-hill', 'how-one-went-out-to-woo', 'gudbrand-on-the-hill-side',
+    'not-a-pin-to-choose-between-them', 'the-three-aunts', 'the-cock-the-cuckoo-and-the-black-cock',
+    'hans-in-luck', 'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
+    'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
   ]);
   const expectedRegions = {
     Africa: 34,
@@ -344,6 +348,24 @@ test('stories 217–226 are the next ten illustrated stories in global order', (
   const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
 
   assert.deepEqual(Array.from(loadStories().slice(216, 226), story => story.id), nextTen);
+  for (const id of nextTen) {
+    assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
+    const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');
+    const match = appSource.match(key);
+    assert.ok(match && match[1].trim().length >= 40, `${id} needs descriptive alt text in script.js`);
+  }
+});
+
+test('stories 227–236 are the next ten illustrated stories in global order', () => {
+  const nextTen = [
+    'why-the-sea-is-salt', 'the-fox-as-herdsman', 'the-cat-on-the-dovrefell',
+    'princess-on-the-glass-hill', 'how-one-went-out-to-woo', 'gudbrand-on-the-hill-side',
+    'not-a-pin-to-choose-between-them', 'the-three-aunts', 'the-cock-the-cuckoo-and-the-black-cock',
+    'hans-in-luck',
+  ];
+  const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
+
+  assert.deepEqual(Array.from(loadStories().slice(226, 236), story => story.id), nextTen);
   for (const id of nextTen) {
     assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
     const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');

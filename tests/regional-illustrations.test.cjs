@@ -57,6 +57,10 @@ const approvedAdditionalIllustrations = [
   'little-silvers-dream-of-the-shoji', 'the-good-thunder',
   'the-lemon-tree-and-the-pumelo', 'the-melon-and-the-professor',
   'why-the-sea-is-salt', 'the-fox-as-herdsman', 'the-cat-on-the-dovrefell',
+  'princess-on-the-glass-hill', 'how-one-went-out-to-woo', 'gudbrand-on-the-hill-side',
+  'not-a-pin-to-choose-between-them', 'the-three-aunts', 'the-cock-the-cuckoo-and-the-black-cock',
+  'hans-in-luck', 'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
+  'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);

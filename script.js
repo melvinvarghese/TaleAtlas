@@ -802,6 +802,45 @@
     },
     'the-cat-on-the-dovrefell': {
       alt: 'Inside a snowy Norwegian cottage on Christmas Eve, a white polar bear peeks from behind the stove as startled trolls scramble out the door.'
+    },
+    'princess-on-the-glass-hill': {
+      alt: 'Boots in gleaming armor gallops up a shimmering glass hill toward a smiling princess holding golden apples while villagers cheer below.'
+    },
+    'how-one-went-out-to-woo': {
+      alt: 'Inside a cozy Norwegian log cottage, a young suitor watches the father rub a chair with his one new coat sleeve as the family shows off single new items.'
+    },
+    'gudbrand-on-the-hill-side': {
+      alt: 'Inside a warm Norwegian cottage, Gudbrand tells his smiling wife about his trades at the table while a surprised neighbor reaches for his coin purse.'
+    },
+    'not-a-pin-to-choose-between-them': {
+      alt: 'Outside a Nordic cottage gate, a farmwoman holds a bundle of wooden utensils traded at market while her husband leans on the gatepost laughing.'
+    },
+    'the-three-aunts': {
+      alt: 'Inside a sunlit stone castle chamber, a grateful young woman watches three kindly old women spin golden flax into fine linen thread.'
+    },
+    'the-cock-the-cuckoo-and-the-black-cock': {
+      alt: 'A rooster, a speckled cuckoo, and a black-cock perch on a wooden pasture fence debating over a spotted cow grazing in a misty sunrise meadow.'
+    },
+    'hans-in-luck': {
+      alt: 'Along a sunlit German country path, cheerful young Hans smiles with relief as a heavy sharpening stone splashes into a clear brook.'
+    },
+    'jorinda-and-jorindel': {
+      alt: 'Inside a sunlit castle tower lined with opened birdcages, Jorindel holds a glowing magic flower as Jorinda transforms back from a bird.'
+    },
+    'the-queen-bee': {
+      alt: 'Outside a fairytale stone castle, a kind prince kneels beside ants gathering pearls while ducks swim on a pond and a queen bee hovers near three sleeping princesses.'
+    },
+    'the-golden-goose': {
+      alt: 'Across a cobblestone town square, a young man carries a gleaming golden goose followed by a stuck-together line of townsfolk as a princess laughs from a balcony.'
+    },
+    'the-elves-and-the-shoemaker': {
+      alt: 'In a candlelit workshop at night, two tiny elves in new miniature coats and boots dance on a workbench while the shoemaker and his wife peek happily.'
+    },
+    'the-three-sillies': {
+      alt: 'Along an English country lane, a bemused traveler watches a villager try to hoist a cow up a ladder onto a mossy thatched roof.'
+    },
+    'the-magpies-nest': {
+      alt: 'On an oak branch, a black-and-white magpie weaves mud and twigs into a nest beside a listening turtle-dove as other birds fly off early.'
     }
   };
 
