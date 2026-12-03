@@ -62,6 +62,9 @@ const approvedAdditionalIllustrations = [
   'hans-in-luck', 'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
   'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
   'the-pedlar-of-swaffham', 'johnny-cake', 'the-hedley-kow', 'the-three-wishes',
+  'the-stars-in-the-sky', 'the-white-parrot', 'the-carnation-youth',
+  'the-enchanted-castle-in-the-sea', 'the-prince-fernando', 'the-frog-and-his-clothes',
+  'the-flower-of-beauty', 'the-rabbit', 'the-cock-and-the-mouse',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);

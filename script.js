@@ -853,6 +853,33 @@
     },
     'the-three-wishes': {
       alt: 'Inside a hearth-lit cottage at suppertime, a wide-eyed woodcutter sits with a black pudding stuck to his nose across from his exasperated wife.'
+    },
+    'the-stars-in-the-sky': {
+      alt: 'Along a moonlit Scottish sea path, a giant fish carries a tiny lassie toward a shimmering stair of starlight rising into the twilight sky.'
+    },
+    'the-white-parrot': {
+      alt: 'In a sunlit Spanish courtyard with a silver fountain, Mariquita steps quietly toward a sleeping white parrot as stone townsfolk awaken.'
+    },
+    'the-carnation-youth': {
+      alt: 'Beside a Spanish courtyard fountain and blooming carnations, a young maiden holds a glowing carnation as helpful songbirds flutter around her.'
+    },
+    'the-enchanted-castle-in-the-sea': {
+      alt: 'Inside a sunlit stone castle hall overlooking the sea, an awakening princess hands an embroidered handkerchief to a young traveler.'
+    },
+    'the-prince-fernando': {
+      alt: 'At a Spanish palace banquet, Maria operates a miniature wooden puppet theater while Prince Cristobal leans forward in sudden recognition.'
+    },
+    'the-frog-and-his-clothes': {
+      alt: 'At a sunlit Spanish village fair, the fisherman’s daughter offers folded clothes to a tiny green frog peeking from her apron pocket.'
+    },
+    'the-flower-of-beauty': {
+      alt: 'In a rose-draped Spanish courtyard, a painter’s apprentice with brush and palette watches a marble bride statue awaken before a relieved prince.'
+    },
+    'the-rabbit': {
+      alt: 'Inside an arched Portuguese palace hall, a princess holds a glass pitcher as a spellbound prince awakens beside a fading white rabbit shadow.'
+    },
+    'the-cock-and-the-mouse': {
+      alt: 'In an Italian village courtyard, a bandaged rooster chats with a hazelnut-holding mouse beside a stone fountain, baker, dog, and woodland friends.'
     }
   };
 
