@@ -1101,7 +1101,20 @@
   }
 
   function updateMetadataFilter(type, value) {
-    metadataFilters[type] = value;
+    if (type === 'region') {
+      // The region select is the single source of truth for region filtering.
+      $('region-filter').value = value || 'all';
+      metadataFilters.region = '';
+      // A country selected under another region must not silently block results.
+      metadataFilters.country = '';
+    } else if (type === 'country') {
+      // Country tags work across the whole collection, regardless of the current region.
+      $('region-filter').value = 'all';
+      metadataFilters.region = '';
+      metadataFilters.country = value;
+    } else {
+      metadataFilters[type] = value;
+    }
     collectionPage = 1;
     renderCards();
   }
@@ -1228,6 +1241,9 @@
   document.querySelectorAll('#region-index [data-region]').forEach((button) => {
     button.addEventListener('click', () => {
       $('region-filter').value = button.dataset.region;
+      metadataFilters.region = '';
+      metadataFilters.country = '';
+      collectionPage = 1;
       renderCards();
       scrollTo($('collection-title'));
     });
@@ -1249,7 +1265,13 @@
   $('prev').addEventListener('click', previousPage);
   $('next').addEventListener('click', nextPage);
   $('search').addEventListener('input', () => { collectionPage = 1; renderCards(); });
-  $('region-filter').addEventListener('change', () => { collectionPage = 1; renderCards(); });
+  $('region-filter').addEventListener('change', () => {
+    // Changing region resets any country/legacy region tag that conflicts with it.
+    metadataFilters.region = '';
+    metadataFilters.country = '';
+    collectionPage = 1;
+    renderCards();
+  });
   $('collection-prev').addEventListener('click', () => {
     if (collectionPage > 1) { collectionPage -= 1; renderCards(); scrollTo($('collection-title')); }
   });
