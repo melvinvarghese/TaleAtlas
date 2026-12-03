@@ -224,6 +224,9 @@ test('189 new stories retain their approved content and only approved illustrati
     'the-stars-in-the-sky', 'the-white-parrot', 'the-carnation-youth',
     'the-enchanted-castle-in-the-sea', 'the-prince-fernando', 'the-frog-and-his-clothes',
     'the-flower-of-beauty', 'the-rabbit', 'the-cock-and-the-mouse',
+    'the-clever-peasant', 'the-foundling-prince', 'the-sun-and-how-it-was-made-by-divine-will', 'the-potter',
+    'christ-and-the-geese', 'christ-and-folk-songs', 'the-magic-mirror',
+    'the-fairies-mint', 'gwrgan-farfdrwchs-fable', 'the-giantesss-apron-full', 'ellens-luck',
   ]);
   const expectedRegions = {
     Africa: 34,
@@ -387,6 +390,40 @@ test('stories 237–246 are the next ten illustrated stories in global order', (
   const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
 
   assert.deepEqual(Array.from(loadStories().slice(236, 246), story => story.id), nextTen);
+  for (const id of nextTen) {
+    assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
+    const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');
+    const match = appSource.match(key);
+    assert.ok(match && match[1].trim().length >= 40, `${id} needs descriptive alt text in script.js`);
+  }
+});
+
+test('stories 247–256 are the next ten illustrated stories in global order', () => {
+  const nextTen = [
+    'the-stars-in-the-sky', 'the-white-parrot', 'the-carnation-youth',
+    'the-enchanted-castle-in-the-sea', 'the-prince-fernando', 'the-frog-and-his-clothes',
+    'the-flower-of-beauty', 'the-rabbit', 'the-cock-and-the-mouse', 'the-clever-peasant',
+  ];
+  const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
+
+  assert.deepEqual(Array.from(loadStories().slice(246, 256), story => story.id), nextTen);
+  for (const id of nextTen) {
+    assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
+    const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');
+    const match = appSource.match(key);
+    assert.ok(match && match[1].trim().length >= 40, `${id} needs descriptive alt text in script.js`);
+  }
+});
+
+test('stories 257–266 are the final ten illustrated stories in global order', () => {
+  const nextTen = [
+    'the-foundling-prince', 'the-sun-and-how-it-was-made-by-divine-will', 'the-potter',
+    'christ-and-the-geese', 'christ-and-folk-songs', 'the-magic-mirror',
+    'the-fairies-mint', 'gwrgan-farfdrwchs-fable', 'the-giantesss-apron-full', 'ellens-luck',
+  ];
+  const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
+
+  assert.deepEqual(Array.from(loadStories().slice(256, 266), story => story.id), nextTen);
   for (const id of nextTen) {
     assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
     const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');

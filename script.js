@@ -880,6 +880,39 @@
     },
     'the-cock-and-the-mouse': {
       alt: 'In an Italian village courtyard, a bandaged rooster chats with a hazelnut-holding mouse beside a stone fountain, baker, dog, and woodland friends.'
+    },
+    'the-clever-peasant': {
+      alt: 'In a sunlit Sicilian courtyard overlooking olive groves, a smiling peasant holds four gold coins on his palm before a curious king and minister.'
+    },
+    'the-foundling-prince': {
+      alt: 'At twilight in a Russian palace gate, a clever lad draped in a fisherman’s net rides a horned goat across the threshold before a startled king.'
+    },
+    'the-sun-and-how-it-was-made-by-divine-will': {
+      alt: 'At golden dawn above a shimmering sea and Russian village, angels lift a radiant sun-crown as Birds of Paradise skim the waves and a rooster crows.'
+    },
+    'the-potter': {
+      alt: 'Along a Russian village road, a smiling potter in a boyar’s fur coat sits in a carriage beside a bewildered nobleman by a wagon of clay pots.'
+    },
+    'christ-and-the-geese': {
+      alt: 'In a sunlit Russian birch meadow, bearded Peter holds a shepherd’s staff watching over flapping geese while a robed figure walks down the road.'
+    },
+    'christ-and-folk-songs': {
+      alt: 'Along a Russian village lane at dusk, a gentle robed traveler smiles outside an open cottage window where a family sings around a balalaika.'
+    },
+    'the-magic-mirror': {
+      alt: 'Inside a Moorish palace hall in Granada, a blushing shepherdess gazes into an ornate hand-mirror held by the barber as the king smiles.'
+    },
+    'the-fairies-mint': {
+      alt: 'Outside a mossy Welsh watermill at midnight, a miller and his friend peek through a window as tiny fairies mill cockle-shells into gold coins.'
+    },
+    'gwrgan-farfdrwchs-fable': {
+      alt: 'High on a sunlit rocky crag in Arvon, a wise white goat looks down politely at a proud lion waiting in the wildflower valley below.'
+    },
+    'the-giantesss-apron-full': {
+      alt: 'Along a Welsh mountain pass overlooking the sea, a giant carrying two huge stones and his giantess wife pause in surprise at a traveler’s sack of worn-out shoes.'
+    },
+    'ellens-luck': {
+      alt: 'Along a cobbled North Wales village lane, Ellen in a Sunday pinafore and bonnet stoops happily beside a mossy gutter to pick up a copper penny.'
     }
   };
 

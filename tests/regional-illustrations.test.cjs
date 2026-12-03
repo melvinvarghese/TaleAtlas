@@ -65,6 +65,9 @@ const approvedAdditionalIllustrations = [
   'the-stars-in-the-sky', 'the-white-parrot', 'the-carnation-youth',
   'the-enchanted-castle-in-the-sea', 'the-prince-fernando', 'the-frog-and-his-clothes',
   'the-flower-of-beauty', 'the-rabbit', 'the-cock-and-the-mouse',
+  'the-clever-peasant', 'the-foundling-prince', 'the-sun-and-how-it-was-made-by-divine-will', 'the-potter',
+  'christ-and-the-geese', 'christ-and-folk-songs', 'the-magic-mirror',
+  'the-fairies-mint', 'gwrgan-farfdrwchs-fable', 'the-giantesss-apron-full', 'ellens-luck',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);
