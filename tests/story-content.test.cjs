@@ -220,6 +220,7 @@ test('189 new stories retain their approved content and only approved illustrati
     'not-a-pin-to-choose-between-them', 'the-three-aunts', 'the-cock-the-cuckoo-and-the-black-cock',
     'hans-in-luck', 'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
     'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
+    'the-pedlar-of-swaffham', 'johnny-cake', 'the-hedley-kow', 'the-three-wishes',
   ]);
   const expectedRegions = {
     Africa: 34,
@@ -366,6 +367,23 @@ test('stories 227–236 are the next ten illustrated stories in global order', (
   const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
 
   assert.deepEqual(Array.from(loadStories().slice(226, 236), story => story.id), nextTen);
+  for (const id of nextTen) {
+    assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
+    const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');
+    const match = appSource.match(key);
+    assert.ok(match && match[1].trim().length >= 40, `${id} needs descriptive alt text in script.js`);
+  }
+});
+
+test('stories 237–246 are the next ten illustrated stories in global order', () => {
+  const nextTen = [
+    'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
+    'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
+    'the-pedlar-of-swaffham', 'johnny-cake', 'the-hedley-kow', 'the-three-wishes',
+  ];
+  const appSource = fs.readFileSync(path.join(root, 'script.js'), 'utf8');
+
+  assert.deepEqual(Array.from(loadStories().slice(236, 246), story => story.id), nextTen);
   for (const id of nextTen) {
     assert.ok(fs.existsSync(path.join(root, 'assets', `${id}.webp`)), `${id} is missing its WebP illustration`);
     const key = new RegExp(`(?:['\"])?${id}(?:['\"])?\\s*:\\s*\\{\\s*alt:\\s*'([^']+)'`, 's');

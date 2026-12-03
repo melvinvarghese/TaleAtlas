@@ -841,6 +841,18 @@
     },
     'the-magpies-nest': {
       alt: 'On an oak branch, a black-and-white magpie weaves mud and twigs into a nest beside a listening turtle-dove as other birds fly off early.'
+    },
+    'the-pedlar-of-swaffham': {
+      alt: 'In a leafy English cottage garden beneath an apple tree, a joyful pedlar kneels beside a dug pit opening a chest of gold coins with his little dog nearby.'
+    },
+    'johnny-cake': {
+      alt: 'A cheerful golden Johnny-cake bounds down a winding English country lane ahead of a chasing boy, old woman, and old man while a sly fox watches.'
+    },
+    'the-hedley-kow': {
+      alt: 'On a twilight Yorkshire lane bordered by stone walls, an elderly village woman laughs as a black iron pot shimmers into a playful goblin.'
+    },
+    'the-three-wishes': {
+      alt: 'Inside a hearth-lit cottage at suppertime, a wide-eyed woodcutter sits with a black pudding stuck to his nose across from his exasperated wife.'
     }
   };
 

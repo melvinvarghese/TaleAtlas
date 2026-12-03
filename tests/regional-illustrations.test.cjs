@@ -61,6 +61,7 @@ const approvedAdditionalIllustrations = [
   'not-a-pin-to-choose-between-them', 'the-three-aunts', 'the-cock-the-cuckoo-and-the-black-cock',
   'hans-in-luck', 'jorinda-and-jorindel', 'the-queen-bee', 'the-golden-goose',
   'the-elves-and-the-shoemaker', 'the-three-sillies', 'the-magpies-nest',
+  'the-pedlar-of-swaffham', 'johnny-cake', 'the-hedley-kow', 'the-three-wishes',
 ];
 const context = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, 'stories.js'), 'utf8'), context);
